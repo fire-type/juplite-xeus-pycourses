@@ -114,3 +114,14 @@ dmypy.json
 # jupyterlite
 *.doit.db
 _output
+
+# vscode
+.vscode/
+.history/
+
+# venvs
+venv/
+
+# project files
+content/modules/future
+content/modules/*/intermediate

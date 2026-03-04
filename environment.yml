@@ -5,3 +5,12 @@ channels:
 dependencies:
   - xeus-python
   - ipycanvas
+  - ipywidgets
+  - pandas
+  - matplotlib
+  - scikit-learn
+  - networkx
+  - scipy
+  - statsmodels
+  - sympy
+  - numpy
